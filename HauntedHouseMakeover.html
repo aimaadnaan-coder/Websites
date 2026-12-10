@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Haunted House Makeover</title>
+    <style>
+        body {
+  background: linear-gradient(#15152d, #40345e);
+  min-height: 100vh;
+  font-family: Arial;
+  text-align: center;
+  color: white;
+}
+
+h1 {
+  color: lavender;
+  text-shadow: 3px 3px black;
+}
+
+#houseArea {
+  max-width: 450px;
+  background-color: #302b45;
+  border: 5px solid purple;
+  border-radius: 20px;
+  margin: 25px auto;
+  padding: 20px;
+  box-shadow: 0 0 15px purple;
+}
+
+#house {
+  transition: 0.5s;
+}
+
+#ghost {
+  display: none;
+}
+
+.controls {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+button {
+  background-color: orange;
+  color: black;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  background-color: yellow;
+}
+
+    </style>
+    
+</head>
+
+<body>
+    <h1 id="title">The Haunted House</h1>
+    <div id="houseArea">
+        <img id="house" src="ghost house.png" width="250">
+        <img id="ghost" src="Ghost pic.png" width="100">
+        <h2 id="message">Something mysterious is hiding...</h2>
+    </div>
+    <div class="controls">
+        <button onclick="changeTheme()">Party Mode</button>
+        <button onclick="showGhost()">Reveal Ghost</button>
+        <button onclick="hideGhost()">Hide Ghost</button>
+        <button onclick="rotateHouse()">Tilt House</button>
+        <button onclick="resizeTitle()">Resize Title</button>
+    </div>
+    <script>
+    // Transform the house into party mode
+function changeTheme() {
+  document.getElementById("houseArea").style.backgroundColor = "mediumorchid";
+  document.getElementById("title").style.color = "yellow";
+  document.getElementById("message").textContent = "Welcome to the spooky party!";
+}
+
+// Reveal the hidden ghost
+function showGhost() {
+  document.getElementById("ghost").style.display = "block";
+  document.getElementById("message").textContent = "Boo! You found the ghost!";
+}
+
+// Hide the ghost
+function hideGhost() {
+  document.getElementById("ghost").style.display = "none";
+}
+
+// Tilt the house
+function rotateHouse() {
+  document.getElementById("house").style.transform = "rotate(10deg)";
+}
+
+// Resize the title
+function resizeTitle() {
+  document.getElementById("title").style.fontSize = "45px";
+}
+</script>
+ 
+</body>
+
+</html>
