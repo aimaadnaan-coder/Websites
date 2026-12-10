@@ -1,0 +1,3 @@
+.filter-hot .project:not(.hot),
+.filter-cold .project:not(.cold),
+.filter-snacks .project:not(.snacks) { display: none; }
